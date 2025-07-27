@@ -1,0 +1,192 @@
+:root{
+    --base-color : #37517E;
+
+}
+
+.hero-container{
+    background-color: var(--base-color);
+}
+
+nav a{
+    color: white !important;
+}
+
+.dropdown-menu a{
+    color: black !important;
+}
+
+.animate-image{
+    animation: move 2s ease-in-out infinite alternate;
+}
+
+@keyframes move{
+    from{
+        transform: translateY(-10px);
+    }to{
+        transform: translateY(10px);
+    }
+}
+
+.text-blue{
+    color: var(--base-color) !important;
+}
+
+
+.gray{
+    width: 150px;
+    height: 2px;
+    background-color: lightgray;
+    margin: auto;
+    position: relative;
+}
+
+.blue{
+    width: 50%;
+    height: 3px;
+    background-color: var(--bs-info);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+
+
+
+
+.hover-info{
+    transition: all .3s;
+}
+.hover-info:hover{
+    color: var(--bs-info)!important;
+}
+
+.text-sm{
+    font-size: 0.8rem !important;
+}
+
+.my-work-card {
+    overflow: hidden;
+}
+
+.my-work-card img{
+    transition: all 0.5s;
+    padding-top: 15px;
+    scale: 1.1;
+    
+}
+.my-work-card:hover img{
+    scale:1.2
+    
+}
+
+.hov{
+    transition: all 0.5s;
+}
+
+.hov:hover{
+    background-color: #0dcaf0 !important;
+}
+
+.number{
+    position: relative;
+    z-index: 9999;
+}
+
+.my-work-card:hover .card-content{
+    transform: translateY(-10px);
+}
+.my-work-card .card-content{
+    transition: all 0.5s;
+}
+
+.text-sm{
+    font-size: 0.8rem !important;
+}
+
+.yellow-star{
+    color: #f1c40f;
+}
+
+.img-fluid{
+    max-width: 100%;
+    height: auto;
+}
+
+.hid{
+    overflow: hidden;
+}
+
+.blog-post img{
+    transition: all 0.5s;
+}
+
+.blog-post:hover img{
+    scale: 1.1;
+    
+}
+.blog-post:hover h5{
+    color:#0dcaf0 !important;
+}
+.blog-post h5{
+    transition: all 0.5s;
+}
+
+.bg-blue{
+    background-color: var(--main-color);
+}
+
+.my-service-card{
+    transition: all 0.4s;
+}
+
+
+.my-service-card:hover{
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+.my-service-card h4{
+    transition: all 0.4s;
+
+    }
+.my-service-card:hover h4{
+    color: var(--bs-info) !important;
+}
+
+.image-container{
+    background: linear-gradient(to right,rgba(68, 92, 125,0.5),rgba(68, 92, 125,0.6)) , url('https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp') fixed;
+}
+
+.img-container{
+    overflow: hidden;
+}
+
+.overlay{
+    bottom: 0;
+    transform: translateY(95px);
+    transition: all 0.2s;
+    background: rgba(255,255,255,0.8);
+    padding: 5px 5px;
+}
+
+.img-container:hover .overlay{
+    transform: translateY(0);
+}
+
+.team-card:hover{
+    transform: translateY(-10px);
+}
+
+.team-card{
+    transition: all 0.4s;
+}
+
+.my-btn:active{
+    scale: 0.95;
+}
+
+.btn-outline-secondary:hover {
+    color: var(--bs-info) !important;
+    border-color: var(--bs-info) !important;
+    background-color: white !important;
+  }
